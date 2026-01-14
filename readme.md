@@ -6,7 +6,7 @@
 
 ## About Me
 
-- Strong interest in **Backend** development and **DevOps** 
+- Strong interest in **Backend**, **DevOps** and **Cloud** 
 - Focused on designing reliable, scalable, and maintainable applications and systems  
 - Passionate about **automation, CI/CD workflows, and cloud-native development**  
 - Interested in Free and Open Source Software (**FOSS**)  
